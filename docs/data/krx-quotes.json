@@ -1,6 +1,6 @@
 {
   "provider": "KRX Open API",
-  "requestedDate": "2026-12-24",
+  "requestedDate": "2026-12-25",
   "asOf": "2026-12-23",
   "quotes": [
     {
@@ -177,7 +177,7 @@
   ],
   "missingCodes": [],
   "warnings": [],
-  "fetchedAt": "2026-12-25T01:22:13.729882+09:00",
+  "fetchedAt": "2026-12-26T01:27:59.007181+09:00",
   "metricsDefinition": {
     "cap": "KRX market capitalization / 100,000,000 KRW",
     "adv": "Mean of most recent 20 market sessions trading value / 100,000,000 KRW",
